@@ -1,1 +1,2 @@
-Welcome to the pra1 wiki!
+①以下にアクセスする。
+https://travis-ci.org/
